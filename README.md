@@ -7,7 +7,7 @@ Aquí están los archivos de práctica y la ruta del semestre. Las tareas, las f
 
 ## ¿Qué vas a lograr?
 
-Con tu equipo, harás el sistema de información del PAEC: una página web que guarda datos en MariaDB y resuelve un problema de tu comunidad.
+Con tu equipo de 4 integrantes, harás el sistema web de la campaña de prevención del PAEC de cuarto semestre, «Concientización sobre riesgos del consumo de sustancias nocivas para la salud y cómo evitarlos»: guarda en MariaDB las actividades, los ponentes, las asistencias y encuestas anónimas, y lo presentan en la jornada de prevención (semanas 15 y 16).
 
 | Parcial | Semanas | Qué haces | Evidencia |
 |---|---|---|---|
