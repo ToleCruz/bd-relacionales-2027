@@ -13,7 +13,7 @@ Con tu equipo de 4 integrantes, harás el sistema web de la campaña de prevenci
 |---|---|---|---|
 | [Parcial 1](parcial-1/) | 1 a 5 | Diseñas la base de datos | Modelo E-R, tablas en 3FN y diccionario de datos |
 | [Parcial 2](parcial-2/) | 6 a 9 | La construyes y la consultas con SQL | Script, datos y banco de 10 consultas |
-| [Parcial 3](parcial-3/) | 10 a 14 | La conectas a un sistema web | Sistema con perfiles, CRUD y reportes |
+| [Parcial 3](parcial-3/) | 10 a 16 | La conectas a un sistema web | Sistema con perfiles, CRUD y reportes |
 
 ## Lo que necesitas instalar
 
